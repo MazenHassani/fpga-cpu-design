@@ -1,0 +1,67 @@
+# Binary project archives and demo videos
+# (large binary files; store separately or use Git LFS if needed)
+*.rar
+*.webm
+
+# Xilinx ISE generated output
+*.ngc
+*.ngd
+*.ncd
+*.pcf
+*.bit
+*.mcs
+*.prm
+*.xrpt
+*.mrp
+*.map
+*.twr
+*.twx
+*.drc
+*.bgn
+*.unroutes
+*.xpi
+*.bld
+_ngo/
+iseconfig/
+xlnx_auto_0_xdb/
+xst/
+isim/
+*.ise
+*.gise
+*.xise.bak
+
+# Vivado generated output (if ever migrated)
+.Xil/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+vivado*.log
+vivado*.jou
+
+# Intel Quartus generated output
+db/
+incremental_db/
+output_files/
+simulation/
+*.qpf
+*.qsf.bak
+*.sof
+*.pof
+*.jic
+*.svf
+*.jdi
+
+# General FPGA tool artifacts
+*.log
+*.cmd_log
+*.xmsgs
+*.didat
+*.stx
+*.vdb
+
+# OS files
+.DS_Store
+Thumbs.db
